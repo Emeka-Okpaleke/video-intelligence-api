@@ -1,0 +1,18 @@
+# Core dependencies
+numpy<2  # Required for opencv-python and ultralytics compatibility
+
+# Web Framework
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# Computer Vision & AI
+ultralytics>=8.3.0  # Updated for PyTorch 2.6+ compatibility
+opencv-python>=4.8.1.78
+
+# Database
+sqlalchemy==2.0.23
+
+# Utilities
+python-dotenv==1.0.0
+aiofiles==23.2.1
